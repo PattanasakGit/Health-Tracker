@@ -15,7 +15,9 @@
   "permissions": [
     "device:os.health",
     "device:os.sleep",
-    "device:os.heart_rate"
+    "device:os.heart_rate",
+    "device:os.stress",
+    "device:os.net.internet"
   ],
   "runtime": {
     "apiVersion": {
